@@ -20,6 +20,6 @@ class ByPublisherIdWTF(FlaskForm):
     publisher_choice = SelectField("PublisherChoice", choices=publishers)
 
 class ByTitleWTF(FlaskForm):
-    pass
+    title_input = StringField("Title", validators=[DataRequired()])
 
 
